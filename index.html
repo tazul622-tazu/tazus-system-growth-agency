@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tazu's System Growth Agency</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #259afa;
+            color: rgb(248, 249, 250);
+        }
+
+        header {
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0,0,0,0.8);
+        }
+
+        header h1 {
+            color: #00ffcc;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 16px;
+        }
+
+        .hero {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #00ffcc, #0066ff);
+            text-align: center;
+            color: black;
+        }
+
+        .hero h2 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: black;
+            color: white;
+            padding: 14px 30px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn:hover {
+            background: #222;
+        }
+
+        .services {
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .services h2 {
+            margin-bottom: 40px;
+            font-size: 35px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #1c1c1c;
+            padding: 30px;
+            margin: 15px;
+            width: 280px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            background: #262626;
+        }
+
+        footer {
+            padding: 30px;
+            text-align: center;
+            background: #000;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Tazu's System Growth Agency</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>We Scale Clinics With AI & Automation</h2>
+    <p>Smart Marketing Systems That Bring Patients Daily</p>
+    <button class="btn">Book Free Strategy Call</button>
+</section>
+
+<section class="services">
+    <h2>Our Premium Services</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>AI Lead Funnel</h3>
+            <p>High converting patient funnels</p>
+        </div>
+
+        <div class="card">
+            <h3>Facebook Ads</h3>
+            <p>Targeted local patient acquisition</p>
+        </div>
+
+        <div class="card">
+            <h3>Automation System</h3>
+            <p>Auto booking & follow-up system</p>
+        </div>
+    </div>
+</section>
+<section class="contact" style="padding:80px 20px; text-align:center; background:#111;">
+    <h2>Contact Us</h2>
+    <p>Send us a message</p>
+
+    <form action="https://formspree.io/f/xykdljnn" method="POST" style="max-width:500px; margin:auto;">
+
+        <input type="text" name="name" placeholder="Your Name" required 
+        style="width:100%; padding:12px; margin:10px 0; border-radius:8px; border:none;">
+
+        <input type="email" name="email" placeholder="Your Email" required 
+        style="width:100%; padding:12px; margin:10px 0; border-radius:8px; border:none;">
+
+        <textarea name="message" placeholder="Your Message" required 
+        style="width:100%; padding:12px; margin:10px 0; border-radius:8px; border:none; height:120px;"></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+</section><a href="https://wa.me/88011724144072" target="_blank" 
+style="position:fixed; bottom:20px; right:20px; background:#25D366; color:white;
+padding:15px 18px; border-radius:50%; text-decoration:none; font-size:22px;">
+💬
+</a>
+<footer>
+    <p>© 2026 Tazu's System Growth Agency | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
